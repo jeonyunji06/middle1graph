@@ -32,7 +32,7 @@ ax.set_yticks([0, 200, 400, 600, 800, 1000])
 ax.set_xlim(-0.5, 15.5)
 ax.set_ylim(-50, 1100)
 ax.grid(True, alpha=0.3)
-st.pyplot(fig, use_container_width=True)
+st.pyplot(fig, width="stretch")
 plt.close(fig)
 
 st.subheader("2. 그래프를 해석해 봅시다")
