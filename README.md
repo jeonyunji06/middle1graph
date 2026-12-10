@@ -8,6 +8,10 @@ A simple Streamlit app template for you to modify!
 
 Prerequisite: install `uv` if you don't already have it.
 
+On Linux, Korean graph labels require the Nanum fonts. Dev Containers and
+Streamlit Community Cloud install them from `packages.txt`; on other Linux
+setups, install the `fonts-nanum` system package before starting the app.
+
 ```
 $ curl -LsSf https://astral.sh/uv/install.sh | sh
 ```

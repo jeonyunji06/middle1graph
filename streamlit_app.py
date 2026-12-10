@@ -1,7 +1,9 @@
 import streamlit as st
 import matplotlib.pyplot as plt
-import koreanize_matplotlib
 import numpy as np
+
+plt.rcParams["font.family"] = "NanumGothic"
+plt.rcParams["axes.unicode_minus"] = False
 
 st.set_page_config(page_title="등굣길 그래프 탐구", page_icon="📈", layout="centered")
 
